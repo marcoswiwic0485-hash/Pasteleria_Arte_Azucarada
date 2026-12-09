@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedidos | Arte Azucarada</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-contenido">
+            <a href="index.html" class="marca">
+                <div class="logo">
+                    <img src="Arte_Azucarada_logo_2.png" alt="Logo de Arte Azucarada">
+                </div>
+                <span>Arte Azucarada</span>
+            </a>
+
+            <nav aria-label="Navegación principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="pedidos.html" class="activo">Pedidos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h1>Realiza tu Pedido</h1>
+        <p>Llena el formulario y nuestro equipo se pondrá en contacto para confirmar tu pedido personalizado.</p>
+
+        <form id="form-pedido">
+            <label for="nombre">
+                Nombre completo
+                <input id="nombre" name="nombre" type="text" required placeholder="Tu nombre">
+            </label>
+
+            <label for="correo">
+                Correo electrónico
+                <input id="correo" name="correo" type="email" required placeholder="tu@email.com">
+            </label>
+
+            <label for="producto">
+                Producto
+                <select id="producto" name="producto">
+                    <option value="Torta personalizada">Torta personalizada</option>
+                    <option value="Cupcakes">Cupcakes</option>
+                    <option value="Galletas">Galletas</option>
+                    <option value="Brownies">Brownies</option>
+                </select>
+            </label>
+
+            <label for="detalles">
+                Detalles del pedido
+                <textarea id="detalles" name="detalles" rows="4" placeholder="Escribe tus ideas, sabores y decoración"></textarea>
+            </label>
+
+            <button type="submit" class="boton-comprar">Enviar pedido</button>
+            <div id="mensaje-pedido" class="mensaje-confirmacion" hidden></div>
+        </form>
+    </main>
+
+    <footer>
+        <div class="footer-contenido">
+            <div class="footer-seccion">
+                <p>© 2026 Arte Azucarada — Repostería Artesanal</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="Pasteleria.js"></script>
+</body>
+</html>
